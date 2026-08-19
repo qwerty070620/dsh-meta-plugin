@@ -1,0 +1,9 @@
+# 本地运行时数据（技能库/经验日志）——包含个人任务信息，不上传
+evolved/
+*.jsonl
+
+# 依赖与杂项
+node_modules/
+*.tgz
+.npm-cache/
+.DS_Store
